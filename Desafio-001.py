@@ -5,5 +5,5 @@ print()
 
 #Adiconar uma variável com mensagem na tela.
 
-msg = 'Bom dia!'
+const msg = 'Bom dia!'
 print(msg)
